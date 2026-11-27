@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Intersalon' }],
   creator: 'Intersalon',
   publisher: 'Intersalon',
-  metadataBase: new URL('https://www.salondescsemartinique.com'),
+  metadataBase: new URL('https://www.salondescemartinique.com'),
   alternates: {
     canonical: '/',
   },
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Salon des CSE & COS de Martinique 2026 | 33ème Édition',
     description: 'Le rendez-vous annuel des responsables CSE & COS en Martinique. Jeudi 1er Octobre 2026 au Palais des Congrès de Madiana.',
-    url: 'https://www.salondescsemartinique.com',
+    url: 'https://www.salondescemartinique.com',
     siteName: 'Salon des CSE & COS de Martinique',
     locale: 'fr_FR',
     type: 'website',
@@ -88,7 +88,7 @@ const jsonLd = {
   organizer: {
     '@type': 'Organization',
     name: 'Intersalon',
-    url: 'https://www.salondescsemartinique.com',
+    url: 'https://www.salondescemartinique.com',
     telephone: '+596596612121',
     email: 'intersaloncaraibe@yahoo.fr',
     address: {
@@ -104,10 +104,10 @@ const jsonLd = {
     price: '0',
     priceCurrency: 'EUR',
     availability: VISITOR_REGISTRATION_OPEN ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut',
-    url: 'https://www.salondescsemartinique.com/visiter',
+    url: 'https://www.salondescemartinique.com/visiter',
     validFrom: '2026-01-01',
   },
-  image: 'https://www.salondescsemartinique.com/images/visuel-2025.jpg',
+  image: 'https://www.salondescemartinique.com/images/visuel-2025.jpg',
   isAccessibleForFree: true,
   audience: {
     '@type': 'BusinessAudience',

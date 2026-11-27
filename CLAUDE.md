@@ -503,7 +503,7 @@ GOOGLE_CREDENTIALS='{"type":"service_account",...}'
 
 - Site actuel : https://www.salondescemartinique.com (Wix)
 - Entrée gratuite mais réservée aux membres CSE/COS
-- URL production prévue : https://www.salondescsemartinique.com
+- URL production prévue : https://www.salondescemartinique.com
 - Déploiement : Vercel, manuel via `npx vercel --prod --yes` (pas d'auto-deploy)
 
 ---

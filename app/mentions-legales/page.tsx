@@ -52,7 +52,7 @@ export default function MentionsLegalesPage() {
               Mentions légales
             </h1>
             <p className="text-base sm:text-lg text-gray-200">
-              Informations légales relatives au site salondescsemartinique.com
+              Informations légales relatives au site salondescemartinique.com
             </p>
           </div>
         </div>

@@ -4,7 +4,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://www.salondescsemartinique.com/sitemap.xml
+Sitemap: https://www.salondescemartinique.com/sitemap.xml
 
 # Disallow API routes
 Disallow: /api/
